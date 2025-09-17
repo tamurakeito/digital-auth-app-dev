@@ -18,5 +18,5 @@
 // https://sb-auth-and-sign.go.jp/api/realms/main/protocol/openid-connect/auth?response_type=code&client_id=.....
 ```
 
-※ `.env`ファイルのセットアップが必要です
+※ `.env`ファイルのセットアップが必要です<br>
 ※ Cloud KMSを利用して署名するため、権限のあるGoogleアカウントでの`gcloud auth login`が必要です（hestia-engineerメンバーの皆さんには付与されています）
